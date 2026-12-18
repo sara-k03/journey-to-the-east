@@ -4,26 +4,24 @@ To view the game, visit this link: https://sara-k03.github.io/journey-to-the-eas
 
 ## Description
 
-Visit: https://www.sarayukondaveeti.com/journey-to-the-east.html#concept 
+TBA
 
 ## Code Structure 
 
-Visit: https://www.sarayukondaveeti.com/journey-to-the-east.html#code-structure 
+TBA
 
 ## AI Usage
 
-Visit: https://www.sarayukondaveeti.com/journey-to-the-east.html#ai-usage
+TBA
 
 ## Credits
 
 ### Images
 
-- **Homepage background:** ["Ellora, cave 16, Kailasa Temple"](https://openverse.org/image/e0bdd905-2022-468c-ae44-54d591796ef1) by Arian Zwegers is licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). The site uses a resized and compressed copy (`background-images/main-ellora-caves-web.jpg`).
-- **Level 1 background:** ["Mumbai Rising"](https://openverse.org/image/8e9f0d3d-384d-4bf7-8f48-681fefa07487) by Vidur Malhotra is marked with [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/). The site uses a resized and compressed copy (`background-images/modern-mumbai-web.jpg`).
-- **Telugu Bonus Level 1 background:** ["Rajahmundry godavari bridge"](https://openverse.org/image/0848c5ba-1ad8-4d7e-9a93-df0f89d3b2e7?q=rajahmundry&p=26) by Godavariguy is marked with [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The site uses `background-images/godavari.jpg`.
+- **Map (title page and Sanskrit page):** ["A New Map of Asia, From the Latest Authorities"](https://commons.wikimedia.org/wiki/File:1806_Cary_Map_of_Asia,_Polynesia,_and_Australia_-_Geographicus_-_Asia-cary-1806.jpg) by John Cary (1806), scanned by [Geographicus Rare Antique Maps](https://www.geographicus.com/) and shared on Wikimedia Commons. Public domain (the mapmaker died in 1835). The site uses a cropped, resized and compressed copy for the title page (`images/asia-cary-1806.jpg`) and a crop zoomed in on India for the Sanskrit page (`images/india-cary-1806.jpg`).
+- **Republic level background:** ["Night view of Mumbai's Marine Drive skyline"](https://www.pexels.com/photo/night-view-of-mumbai-s-marine-drive-skyline-33948766/) from Pexels, used under the [Pexels License](https://www.pexels.com/license/) (free to use, credit not required). The site uses a resized copy (`images/marine-drive-night.jpg`).
 
 ### Fonts
 
-- **[Jaini](https://github.com/EkType/Jaini)** by Ek Type (Devanagari by Girish Dalvi and Maithili Shingre; Latin by Taresh Vohra). Copyright 2016 The Jaini Project Authors. Licensed under the [SIL Open Font License 1.1](https://openfontlicense.org). See `fonts/jaini/OFL.txt`.
-- **[Noto Serif Devanagari](https://fonts.google.com/noto/specimen/Noto+Serif+Devanagari)** by Google, loaded from Google Fonts. Licensed under the [SIL Open Font License 1.1](https://openfontlicense.org).
-- **[Noto Serif Telugu](https://fonts.google.com/noto/specimen/Noto+Serif+Telugu)** by Google, loaded from Google Fonts. Licensed under the [SIL Open Font License 1.1](https://openfontlicense.org).
+- **[IM Fell English](https://fonts.google.com/specimen/IM+Fell+English)** by Igino Marini, loaded from Google Fonts. Licensed under the [SIL Open Font License 1.1](https://openfontlicense.org).
+- **[EB Garamond](https://fonts.google.com/specimen/EB+Garamond)** by Georg Duffner and Octavio Pardo, loaded from Google Fonts. Licensed under the [SIL Open Font License 1.1](https://openfontlicense.org).

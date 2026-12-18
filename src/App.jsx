@@ -1,7 +1,7 @@
-import { HashRouter, Routes, Route } from 'react-router-dom'
-import Home from './pages/Home.jsx'
-import Republic from './pages/Republic.jsx'
-import Godavari from './pages/Godavari.jsx'
+import { HashRouter, Route, Routes } from 'react-router-dom'
+import Home from './Home.jsx'
+import Sanskrit from './Sanskrit.jsx'
+import Republic from './Republic.jsx'
 
 // HashRouter keeps deep links working on GitHub Pages, which has no SPA fallback.
 export default function App() {
@@ -9,8 +9,8 @@ export default function App() {
     <HashRouter>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/level/republic" element={<Republic />} />
-        <Route path="/level/godavari" element={<Godavari />} />
+        <Route path="/sanskrit" element={<Sanskrit />} />
+        <Route path="/sanskrit/republic" element={<Republic />} />
         <Route path="*" element={<Home />} />
       </Routes>
     </HashRouter>
