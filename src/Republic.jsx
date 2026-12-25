@@ -19,7 +19,7 @@ export default function Republic() {
 
   return (
     <div className="language-page republic" style={{ '--background': `url(${background})` }}>
-      <Link to="/sanskrit" className="back-link">← Sanskrit levels</Link>
+      <Link to="/" className="back-link">← All levels</Link>
 
       <header className="title-banner">
         <h1 className="title">Republic</h1>

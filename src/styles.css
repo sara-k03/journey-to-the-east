@@ -44,44 +44,7 @@ body {
   background: #2a1f14;
 }
 
-/* ---------- Map ---------- */
-
-.home {
-  position: fixed;
-  inset: 0;
-  overflow: hidden;
-}
-
-/*
-  The map always fills the screen, like a cover background, but stays one box so the
-  pins (placed in % of the image) line up at every size. When the screen is a different
-  shape from the map, the overflow is cut off around India and China (the focus point)
-  rather than around the map's center, without ever leaving an empty edge.
-*/
-.map {
-  --ratio: 1.3393; /* image width / height */
-  --focus-x: 0.36;
-  --focus-y: 0.59;
-  --w: max(100vw, 100dvh * var(--ratio));
-  --h: calc(var(--w) / var(--ratio));
-
-  position: absolute;
-  width: var(--w);
-  height: var(--h);
-  left: clamp(calc(100vw - var(--w)), calc(50vw - var(--w) * var(--focus-x)), 0px);
-  top: clamp(calc(100dvh - var(--h)), calc(50dvh - var(--h) * var(--focus-y)), 0px);
-}
-
-.map-image {
-  display: block;
-  width: 100%;
-  height: 100%;
-  user-select: none;
-  -webkit-user-drag: none;
-}
-
 /* Soft vignette so the edges read like an old print. */
-.home::after,
 .language-page::after {
   content: '';
   position: fixed;
@@ -93,11 +56,10 @@ body {
 /* ---------- Title ---------- */
 
 .title-banner {
-  position: absolute;
-  z-index: 2;
-  top: clamp(16px, 4vh, 40px);
-  left: 50%;
-  transform: translateX(-50%);
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 40px;
   padding: 10px 36px 14px;
   border: 1px solid var(--panel-border);
   outline: var(--panel-outline);
@@ -105,7 +67,6 @@ body {
   background: var(--panel-bg);
   box-shadow: 0 6px 24px rgba(42, 31, 20, 0.35);
   text-align: center;
-  white-space: nowrap;
   backdrop-filter: var(--panel-blur);
   -webkit-backdrop-filter: var(--panel-blur);
 }
@@ -117,119 +78,6 @@ body {
   line-height: 1.1;
   letter-spacing: 0.02em;
   color: var(--text);
-}
-
-/* ---------- Pins ---------- */
-
-.pin {
-  position: absolute;
-  z-index: 1;
-  transform: translate(-50%, -50%);
-}
-
-.pin:hover,
-.pin:focus-within,
-.pin.is-open {
-  z-index: 3;
-}
-
-.pin-button {
-  position: relative;
-  display: block;
-  width: 24px;
-  height: 24px;
-  padding: 0;
-  border: 2px solid var(--paper);
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #c4473a, var(--wax) 55%, var(--wax-dark));
-  box-shadow: 0 2px 6px rgba(42, 31, 20, 0.6), 0 0 0 1px rgba(42, 31, 20, 0.5);
-  cursor: pointer;
-  transition: transform 0.15s ease;
-}
-
-/* A slow ring that pulses out from each pin so they're easy to spot on the busy map. */
-.pin-button::after {
-  content: '';
-  position: absolute;
-  inset: -2px;
-  border-radius: 50%;
-  border: 2px solid var(--wax);
-  animation: pin-pulse 2.4s ease-out infinite;
-  pointer-events: none;
-}
-
-@keyframes pin-pulse {
-  from {
-    transform: scale(1);
-    opacity: 0.8;
-  }
-  to {
-    transform: scale(2.4);
-    opacity: 0;
-  }
-}
-
-.pin-button:hover,
-.pin.is-open .pin-button {
-  transform: scale(1.15);
-}
-
-.pin-button:focus-visible {
-  outline: 3px solid var(--focus-ring);
-  outline-offset: 3px;
-}
-
-/* ---------- Pin card ---------- */
-
-.pin-card {
-  position: absolute;
-  bottom: calc(100% + 12px);
-  left: 50%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 2px;
-  padding: 8px 18px 10px;
-  border: 1px solid var(--panel-border);
-  background: var(--panel-bg-solid);
-  box-shadow: 0 6px 18px rgba(42, 31, 20, 0.4);
-  white-space: nowrap;
-  pointer-events: none;
-  opacity: 0;
-  transform: translate(-50%, 4px);
-  transition: opacity 0.15s ease, transform 0.15s ease;
-}
-
-/* Small pointer under the card, aimed at the pin. */
-.pin-card::after {
-  content: '';
-  position: absolute;
-  top: 100%;
-  left: 50%;
-  width: 10px;
-  height: 10px;
-  border-right: 1px solid var(--panel-border);
-  border-bottom: 1px solid var(--panel-border);
-  background: var(--panel-bg-solid);
-  transform: translate(-50%, -50%) rotate(45deg);
-}
-
-.pin:hover .pin-card,
-.pin:focus-within .pin-card,
-.pin.is-open .pin-card {
-  opacity: 1;
-  transform: translate(-50%, 0);
-}
-
-.pin-name {
-  font-size: 1.5rem;
-  line-height: 1.1;
-}
-
-.pin-status {
-  font-size: 1rem;
-  font-style: italic;
-  color: var(--text-soft);
 }
 
 /* ---------- Language pages ---------- */
@@ -255,7 +103,7 @@ body {
   background-position: center, var(--focus, center);
 }
 
-.sanskrit {
+.parchment {
   --focus: 53% 54%;
   --overlay: linear-gradient(rgba(243, 230, 200, 0.35), rgba(42, 31, 20, 0.35));
 }
@@ -292,18 +140,6 @@ body {
 /* The vignette is for old prints; the night photo doesn't need it. */
 .republic::after {
   content: none;
-}
-
-/* Within a page the title sits in the normal flow instead of floating over a map. */
-.language-page .title-banner {
-  position: relative;
-  top: auto;
-  left: auto;
-  transform: none;
-  width: fit-content;
-  max-width: 100%;
-  margin: 0 auto 40px;
-  white-space: normal;
 }
 
 .back-link {
@@ -902,11 +738,6 @@ a.level-card .level-number {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .pin-button::after {
-    animation: none;
-    opacity: 0;
-  }
-
   * {
     transition: none !important;
   }
