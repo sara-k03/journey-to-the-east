@@ -26,6 +26,9 @@
   --bad: var(--wax);
   --bad-bg: rgba(158, 43, 31, 0.18);
   --good: #3d6b2f;
+  --good-bg: rgba(61, 107, 47, 0.14);
+  --warn: #8a6a12;
+  --warn-bg: rgba(200, 160, 40, 0.16);
   --focus-ring: var(--ink);
   --backdrop: rgba(30, 21, 12, 0.6);
 
@@ -137,8 +140,107 @@ body {
   font-family: 'EB Garamond', Georgia, serif;
 }
 
-/* The vignette is for old prints; the night photo doesn't need it. */
-.republic::after {
+/* Maratha (level 2): Rajgad in the monsoon. Dark basalt glass and saffron, after the bhagwa flag. */
+.maratha {
+  --focus: 50% 40%;
+  --overlay: linear-gradient(rgba(14, 16, 14, 0.35), rgba(14, 16, 14, 0.2));
+
+  --panel-bg: rgba(22, 22, 20, 0.78);
+  --panel-bg-solid: rgba(26, 25, 22, 0.97);
+  --panel-border: rgba(255, 196, 120, 0.32);
+  --panel-border-soft: rgba(255, 220, 170, 0.2);
+  --panel-outline: none;
+  --panel-blur: blur(10px);
+  --tint: rgba(255, 220, 170, 0.1);
+  --text: #f6efe4;
+  --text-soft: rgba(246, 239, 228, 0.7);
+  --tile-bg: rgba(255, 220, 170, 0.08);
+  --tile-bg-empty: rgba(255, 220, 170, 0.04);
+  --accent: #f59a3c;
+  --accent-strong: #ffb366;
+  --on-accent: #1d1206;
+  --bad: #f08a7a;
+  --bad-bg: rgba(240, 138, 122, 0.16);
+  --good: #9fd39a;
+  --good-bg: rgba(159, 211, 154, 0.14);
+  --warn: #f2cf7a;
+  --warn-bg: rgba(242, 207, 122, 0.14);
+  --focus-ring: #ffb366;
+  --backdrop: rgba(0, 0, 0, 0.6);
+
+  color-scheme: dark;
+  font-family: 'EB Garamond', Georgia, serif;
+}
+
+/* Vijayanagara (level 3): sunset over the ruins of Hampi. Warm granite glass and gold. */
+.vijayanagara {
+  --focus: 50% 55%;
+  --overlay: linear-gradient(rgba(20, 12, 6, 0.3), rgba(20, 12, 6, 0.15));
+
+  --panel-bg: rgba(36, 24, 16, 0.78);
+  --panel-bg-solid: rgba(40, 27, 18, 0.97);
+  --panel-border: rgba(240, 192, 110, 0.34);
+  --panel-border-soft: rgba(240, 200, 140, 0.2);
+  --panel-outline: none;
+  --panel-blur: blur(10px);
+  --tint: rgba(240, 200, 140, 0.1);
+  --text: #f8efe2;
+  --text-soft: rgba(248, 239, 226, 0.7);
+  --tile-bg: rgba(240, 200, 140, 0.08);
+  --tile-bg-empty: rgba(240, 200, 140, 0.04);
+  --accent: #e9b44c;
+  --accent-strong: #f6cd72;
+  --on-accent: #1f1406;
+  --bad: #f08a7a;
+  --bad-bg: rgba(240, 138, 122, 0.16);
+  --good: #a5d79a;
+  --good-bg: rgba(165, 215, 154, 0.14);
+  --warn: #f2cf7a;
+  --warn-bg: rgba(242, 207, 122, 0.14);
+  --focus-ring: #f6cd72;
+  --backdrop: rgba(0, 0, 0, 0.6);
+
+  color-scheme: dark;
+  font-family: 'EB Garamond', Georgia, serif;
+}
+
+/* Chola (level 4): the Brihadisvara temple at Thanjavur by night. Midnight glass and bronze. */
+.chola {
+  --focus: 62% 50%;
+  --overlay: linear-gradient(rgba(6, 8, 24, 0.25), rgba(6, 8, 24, 0.1));
+
+  --panel-bg: rgba(14, 17, 38, 0.8);
+  --panel-bg-solid: rgba(17, 20, 44, 0.97);
+  --panel-border: rgba(222, 160, 102, 0.34);
+  --panel-border-soft: rgba(222, 170, 120, 0.2);
+  --panel-outline: none;
+  --panel-blur: blur(10px);
+  --tint: rgba(222, 170, 120, 0.1);
+  --text: #f3efe8;
+  --text-soft: rgba(243, 239, 232, 0.7);
+  --tile-bg: rgba(222, 170, 120, 0.08);
+  --tile-bg-empty: rgba(222, 170, 120, 0.04);
+  --accent: #dc9a5f;
+  --accent-strong: #ecb47e;
+  --on-accent: #170f08;
+  --bad: #f08a7a;
+  --bad-bg: rgba(240, 138, 122, 0.16);
+  --good: #9fd39a;
+  --good-bg: rgba(159, 211, 154, 0.14);
+  --warn: #f2cf7a;
+  --warn-bg: rgba(242, 207, 122, 0.14);
+  --focus-ring: #ecb47e;
+  --backdrop: rgba(0, 0, 0, 0.6);
+
+  color-scheme: dark;
+  font-family: 'EB Garamond', Georgia, serif;
+}
+
+/* The vignette is for old prints; the photos don't need it. */
+.republic::after,
+.maratha::after,
+.vijayanagara::after,
+.chola::after {
   content: none;
 }
 
@@ -542,6 +644,328 @@ a.level-card .level-number {
   }
 }
 
+/* ---------- Noun quiz ---------- */
+
+.quiz {
+  max-width: 640px;
+  margin: 0 auto;
+  border: 1px solid var(--panel-border);
+  background: var(--panel-bg);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  font-family: 'EB Garamond', Georgia, serif;
+  backdrop-filter: var(--panel-blur);
+  -webkit-backdrop-filter: var(--panel-blur);
+}
+
+.quiz-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 20px;
+}
+
+.quiz-bar-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.quiz-count {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--text-soft);
+}
+
+.quiz-count strong {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.quiz-progress {
+  height: 4px;
+  background: var(--tint);
+}
+
+.quiz-progress-fill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.4s ease;
+}
+
+.quiz-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 24px 28px;
+}
+
+.quiz-step {
+  margin: 0;
+  font-size: 0.95rem;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  color: var(--text-soft);
+}
+
+.quiz-prompt {
+  margin: -8px 0 4px;
+  font-size: clamp(1.6rem, 5vw, 2.2rem);
+  line-height: 1.2;
+}
+
+.quiz-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 10px 14px;
+  border: 1px solid var(--panel-border);
+  background: var(--tile-bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.45rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.quiz-option:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--tint);
+}
+
+.quiz-option:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.quiz-option:disabled {
+  cursor: default;
+}
+
+.quiz-option-key {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--panel-border-soft);
+  border-radius: 50%;
+  font-size: 0.85rem;
+  color: var(--text-soft);
+}
+
+.quiz-option.is-right {
+  border: 2px solid var(--good);
+  background: var(--good-bg);
+}
+
+.quiz-option.is-wrong {
+  border: 2px solid var(--bad);
+  background: var(--bad-bg);
+}
+
+.quiz-option.is-faded {
+  opacity: 0.45;
+}
+
+.quiz-write {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.quiz-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--panel-border);
+  background: var(--tile-bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.6rem;
+}
+
+.quiz-input::placeholder {
+  color: var(--text-soft);
+  opacity: 0.6;
+}
+
+.quiz-input:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.quiz-input.is-right {
+  border: 2px solid var(--good);
+}
+
+.quiz-input.is-almost {
+  border: 2px solid var(--warn);
+}
+
+.quiz-input.is-wrong {
+  border: 2px solid var(--bad);
+}
+
+.iast-keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.iast-key {
+  min-width: 40px;
+  padding: 4px 8px;
+  border: 1px solid var(--panel-border-soft);
+  background: var(--tile-bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.iast-key:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.iast-key:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.iast-key:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.quiz-write-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.ink-button:disabled,
+.ink-button:disabled:hover {
+  background: var(--accent);
+  opacity: 0.5;
+  cursor: default;
+}
+
+.quiz-skip {
+  padding: 4px 0;
+  border: none;
+  background: none;
+  color: var(--text-soft);
+  font: inherit;
+  font-size: 1.05rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.quiz-skip:hover {
+  color: var(--text);
+}
+
+.quiz-skip:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.quiz-feedback {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 14px 16px;
+  border-left: 3px solid var(--bad);
+  background: var(--bad-bg);
+}
+
+.quiz-feedback.is-right {
+  border-color: var(--good);
+  background: var(--good-bg);
+}
+
+.quiz-feedback.is-almost {
+  border-color: var(--warn);
+  background: var(--warn-bg);
+}
+
+.quiz-verdict {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.quiz-note {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--text-soft);
+}
+
+.quiz-answer {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+}
+
+.quiz-word {
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+
+.quiz-note .quiz-word {
+  font-size: inherit;
+}
+
+.quiz-gender {
+  font-size: 0.75em;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--text-soft);
+}
+
+.quiz-meaning {
+  color: var(--text-soft);
+}
+
+.quiz-meaning::before {
+  content: '· ';
+}
+
+.quiz-done {
+  align-items: center;
+  text-align: center;
+}
+
+.quiz-done-title {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+@media (max-width: 480px) {
+  .quiz-bar,
+  .quiz-card {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .quiz-options {
+    grid-template-columns: 1fr;
+  }
+
+  .quiz-option {
+    min-height: 48px;
+    font-size: 1.3rem;
+  }
+}
+
 /* ---------- Lesson pop-up ---------- */
 
 .dialog {
@@ -613,6 +1037,14 @@ a.level-card .level-number {
   margin: 24px 0 10px;
   font-weight: 500;
   font-size: 1.45rem;
+}
+
+/* A lesson that is just text (e.g. Chola's). */
+.lesson-text p {
+  max-width: 62ch;
+  margin: 18px 0 0;
+  font-size: 1.25rem;
+  line-height: 1.55;
 }
 
 /* The tables scroll sideways on narrow screens, with the row labels pinned. */

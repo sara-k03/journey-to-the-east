@@ -1,7 +1,8 @@
-import { useEffect, useId, useRef, useState } from 'react'
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import AlphabetLesson from './AlphabetLesson.jsx'
 import ChartGame from './ChartGame.jsx'
+import Dialog from './Dialog.jsx'
 import LightBulbButton from './LightBulbButton.jsx'
 import { hasPassed, markPassed } from './progress.js'
 import background from '../images/marine-drive-night.jpg'
@@ -37,7 +38,7 @@ export default function Republic() {
               Game
             </button>
           </div>
-          <p className="level-panel-note">Use practice mode to learn and use game mode to finish the level.</p>
+          <p className="level-panel-note">Sort the letters into their respective categories. Use practice mode to learn and use game mode to finish the level.</p>
           <LightBulbButton onClick={() => setLessonOpen(true)} />
         </div>
       ) : (
@@ -54,37 +55,5 @@ export default function Republic() {
         <AlphabetLesson />
       </Dialog>
     </div>
-  )
-}
-
-// Modal pop-up. Closes on Escape, the × button, or a click outside it.
-function Dialog({ open, onClose, title, children }) {
-  const ref = useRef(null)
-  const titleId = useId()
-
-  useEffect(() => {
-    const dialog = ref.current
-    if (open && !dialog.open) dialog.showModal()
-    if (!open && dialog.open) dialog.close()
-  }, [open])
-
-  return (
-    <dialog
-      ref={ref}
-      className="dialog"
-      aria-labelledby={titleId}
-      onClose={onClose}
-      onClick={(e) => e.target === ref.current && onClose()}
-    >
-      <div className="dialog-inner">
-        <header className="dialog-header">
-          <h2 id={titleId}>{title}</h2>
-          <button type="button" className="dialog-close" aria-label="Close" onClick={onClose}>
-            ×
-          </button>
-        </header>
-        {children}
-      </div>
-    </dialog>
   )
 }

@@ -1,13 +1,12 @@
 import { Link } from 'react-router-dom'
-import { hasPassed } from './progress.js'
+import { levelPercent } from './progress.js'
+import { quizLevels } from './quizLevels.jsx'
 import background from '../images/india-cary-1806.jpg'
 
 // Levels with a `path` are open; the rest say "Coming soon".
 const levels = [
   { name: 'Republic', path: '/republic', description: 'Varṇamālā · The Alphabet' },
-  { name: 'Maratha' },
-  { name: 'Vijayanagara' },
-  { name: 'Chola' },
+  ...quizLevels.map(({ id, name, description }) => ({ name, path: `/${id}`, description })),
   { name: 'Rashtrakuta' },
   { name: 'Chalukya' },
   { name: 'Kamarupa' },
@@ -28,7 +27,7 @@ export default function Home() {
 
       <ol className="levels">
         {levels.map(({ name, path, description }, i) => {
-          const percent = hasPassed(name.toLowerCase()) ? 100 : 0
+          const percent = levelPercent(name.toLowerCase())
           return (
             <li key={name} className="level">
               <LevelCard path={path}>
