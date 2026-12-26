@@ -1,0 +1,344 @@
+sentence,answer,word,case,number,english
+___ vanam gacchati.,rāmaḥ,rāma,prathamā,ekavacanam,Rāma goes to the forest.
+sītā ___ paśyati.,rāmam,rāma,dvitīyā,ekavacanam,Sītā sees Rāma.
+lakṣmaṇaḥ ___ saha gacchati.,rāmeṇa,rāma,tṛtīyā,ekavacanam,Lakṣmaṇa goes with Rāma.
+hanumān ___ phalam yacchati.,rāmāya,rāma,caturthī,ekavacanam,Hanumān gives a fruit to Rāma.
+lakṣmaṇaḥ ___ dūram na gacchati.,rāmāt,rāma,pañcamī,ekavacanam,Lakṣmaṇa does not go far from Rāma.
+___ bāṇaḥ tīkṣṇaḥ asti.,rāmasya,rāma,ṣaṣṭhī,ekavacanam,Rāma's arrow is sharp.
+prajāḥ ___ snihyanti.,rāme,rāma,saptamī,ekavacanam,The people are fond of Rāma.
+"he ___, atra āgaccha.",rāma,rāma,sambodhana,ekavacanam,"O Rāma, come here."
+dvau ___ ākāśe tiṣṭhataḥ.,devau,deva,prathamā,dvivacanam,Two gods stand in the sky.
+___ svarge vasanti.,devāḥ,deva,prathamā,bahuvacanam,The gods live in heaven.
+bhaktāḥ ___ namanti.,devān,deva,dvitīyā,bahuvacanam,The devotees bow to the gods.
+___ asurāḥ jitāḥ.,devaiḥ,deva,tṛtīyā,bahuvacanam,The demons were defeated by the gods.
+ṛṣiḥ ___ haviḥ yacchati.,devebhyaḥ,deva,caturthī,bahuvacanam,The sage offers an oblation to the gods.
+rājā ___ varam labhate.,devāt,deva,pañcamī,ekavacanam,The king receives a boon from the god.
+___ mandiram sundaram asti.,devasya,deva,ṣaṣṭhī,ekavacanam,The god's temple is beautiful.
+indraḥ ___ rājā asti.,devānām,deva,ṣaṣṭhī,bahuvacanam,Indra is the king of the gods.
+bhaktaḥ ___ viśvasiti.,deve,deva,saptamī,ekavacanam,The devotee trusts in the god.
+bhaktāḥ ___ viśvasanti.,deveṣu,deva,saptamī,bahuvacanam,The devotees trust in the gods.
+"he ___, rakṣata.",devāḥ,deva,sambodhana,bahuvacanam,"O gods, protect us!"
+___ grāmam gacchati.,naraḥ,nara,prathamā,ekavacanam,The man goes to the village.
+dvau ___ mārge calataḥ.,narau,nara,prathamā,dvivacanam,Two men walk on the road.
+nṛpaḥ ___ āhvayati.,narān,nara,dvitīyā,bahuvacanam,The king calls the men.
+bālikā dvābhyām ___ saha gacchati.,narābhyām,nara,tṛtīyā,dvivacanam,The girl goes with two men.
+rājā ___ dhanam yacchati.,narebhyaḥ,nara,caturthī,bahuvacanam,The king gives wealth to the men.
+bālakaḥ ___ bibheti.,narebhyaḥ,nara,pañcamī,bahuvacanam,The boy is afraid of the men.
+dvayoḥ ___ gṛham nadyāḥ samīpe asti.,narayoḥ,nara,ṣaṣṭhī,dvivacanam,The two men's house is near the river.
+rājā ___ hitam cintayati.,narāṇām,nara,ṣaṣṭhī,bahuvacanam,The king thinks about the welfare of the men.
+sā ___ viśvasiti.,nareṣu,nara,saptamī,bahuvacanam,She trusts in the men.
+"he ___, kutra gacchatha?",narāḥ,nara,sambodhana,bahuvacanam,"O men, where are you going?"
+___ āśrame vasati.,muniḥ,muni,prathamā,ekavacanam,The sage lives in the hermitage.
+dvau ___ nadyāḥ tīre tiṣṭhataḥ.,munī,muni,prathamā,dvivacanam,Two sages stand on the bank of the river.
+___ tapaḥ kurvanti.,munayaḥ,muni,prathamā,bahuvacanam,The sages practise austerities.
+rājā ___ namati.,munim,muni,dvitīyā,ekavacanam,The king bows to the sage.
+bhaktāḥ ___ pūjayanti.,munīn,muni,dvitīyā,bahuvacanam,The devotees honour the sages.
+śiṣyaḥ ___ saha vanam gacchati.,muninā,muni,tṛtīyā,ekavacanam,The student goes to the forest with the sage.
+rājā ___ phalāni yacchati.,munaye,muni,caturthī,ekavacanam,The king gives fruits to the sage.
+śiṣyaḥ ___ jñānam labhate.,muneḥ,muni,pañcamī,ekavacanam,The student receives knowledge from the sage.
+___ vacanam satyam asti.,muneḥ,muni,ṣaṣṭhī,ekavacanam,The sage's word is true.
+___ āśramāḥ vane santi.,munīnām,muni,ṣaṣṭhī,bahuvacanam,The hermitages of the sages are in the forest.
+___ krodhaḥ na asti.,munau,muni,saptamī,ekavacanam,There is no anger in the sage.
+"he ___, mama praśnam śṛṇu.",mune,muni,sambodhana,ekavacanam,"O sage, listen to my question."
+___ jagat rakṣati.,hariḥ,hari,prathamā,ekavacanam,Hari protects the world.
+bhaktāḥ ___ smaranti.,harim,hari,dvitīyā,ekavacanam,The devotees remember Hari.
+___ asuraḥ hataḥ.,hariṇā,hari,tṛtīyā,ekavacanam,The demon was killed by Hari.
+bhaktaḥ ___ puṣpāṇi arpayati.,haraye,hari,caturthī,ekavacanam,The devotee offers flowers to Hari.
+sarvam jagat ___ udbhavati.,hareḥ,hari,pañcamī,ekavacanam,The whole world arises from Hari.
+___ nāma madhuram asti.,hareḥ,hari,ṣaṣṭhī,ekavacanam,Hari's name is sweet.
+bhaktasya manaḥ ___ ramate.,harau,hari,saptamī,ekavacanam,The devotee's mind delights in Hari.
+"he ___, mām rakṣa.",hare,hari,sambodhana,ekavacanam,"O Hari, protect me."
+___ pāṭham pāṭhayati.,guruḥ,guru,prathamā,ekavacanam,The teacher teaches the lesson.
+dvau ___ āgacchataḥ.,gurū,guru,prathamā,dvivacanam,Two teachers are coming.
+śiṣyāḥ ___ namanti.,gurum,guru,dvitīyā,ekavacanam,The students bow to the teacher.
+śiṣyaḥ ___ saha paṭhati.,guruṇā,guru,tṛtīyā,ekavacanam,The student studies with the teacher.
+śiṣyaḥ ___ dakṣiṇām yacchati.,gurave,guru,caturthī,ekavacanam,The student gives the fee to the teacher.
+śiṣyāḥ ___ puṣpāṇi yacchanti.,gurubhyaḥ,guru,caturthī,bahuvacanam,The students give flowers to the teachers.
+śiṣyaḥ ___ vidyām labhate.,guroḥ,guru,pañcamī,ekavacanam,The student gains learning from the teacher.
+___ āśramaḥ śāntaḥ asti.,guroḥ,guru,ṣaṣṭhī,ekavacanam,The teacher's hermitage is peaceful.
+___ upadeśāḥ hitāḥ santi.,gurūṇām,guru,ṣaṣṭhī,bahuvacanam,The teachings of the teachers are beneficial.
+śiṣyāṇām bhaktiḥ ___ asti.,gurau,guru,saptamī,ekavacanam,The students' devotion is for the teacher.
+"he ___, kṛpayā vada.",guro,guru,sambodhana,ekavacanam,"O teacher, please speak."
+___ rodati.,śiśuḥ,śiśu,prathamā,ekavacanam,The baby cries.
+dvau ___ śayyāyām svapitaḥ.,śiśū,śiśu,prathamā,dvivacanam,Two babies sleep on the bed.
+___ krīḍanti.,śiśavaḥ,śiśu,prathamā,bahuvacanam,The babies play.
+mātā ___ paśyati.,śiśum,śiśu,dvitīyā,ekavacanam,The mother looks at the baby.
+mātā ___ rakṣati.,śiśūn,śiśu,dvitīyā,bahuvacanam,The mother protects the babies.
+mātā ___ saha krīḍati.,śiśunā,śiśu,tṛtīyā,ekavacanam,The mother plays with the baby.
+mātā ___ dugdham yacchati.,śiśave,śiśu,caturthī,ekavacanam,The mother gives milk to the baby.
+___ hāsaḥ madhuraḥ asti.,śiśoḥ,śiśu,ṣaṣṭhī,ekavacanam,The baby's laughter is sweet.
+imāni ___ krīḍanakāni santi.,śiśūnām,śiśu,ṣaṣṭhī,bahuvacanam,These are the babies' toys.
+mātuḥ snehaḥ dvayoḥ ___ asti.,śiśvoḥ,śiśu,saptamī,dvivacanam,The mother's love is for her two babies.
+"he ___, rodanam mā kuru.",śiśo,śiśu,sambodhana,ekavacanam,"O child, don't cry."
+___ gṛham āgacchati.,pitā,pitṛ,prathamā,ekavacanam,Father comes home.
+mama ___ gṛhe vasataḥ.,pitarau,pitṛ,prathamā,dvivacanam,My parents live at home.
+putraḥ ___ namati.,pitaram,pitṛ,dvitīyā,ekavacanam,The son bows to his father.
+putrāḥ ___ smaranti.,pitṝn,pitṛ,dvitīyā,bahuvacanam,The sons remember their forefathers.
+putraḥ ___ saha āpaṇam gacchati.,pitrā,pitṛ,tṛtīyā,ekavacanam,The son goes to the market with his father.
+putrī ___ jalam yacchati.,pitre,pitṛ,caturthī,ekavacanam,The daughter gives water to her father.
+vayam ___ jalam arpayāmaḥ.,pitṛbhyaḥ,pitṛ,caturthī,bahuvacanam,We offer water to the ancestors.
+putraḥ ___ dhanam labhate.,pituḥ,pitṛ,pañcamī,ekavacanam,The son gets money from his father.
+mama ___ nāma rāmaḥ asti.,pituḥ,pitṛ,ṣaṣṭhī,ekavacanam,My father's name is Rāma.
+___ āśīrvādaḥ mahān asti.,pitṝṇām,pitṛ,ṣaṣṭhī,bahuvacanam,The blessing of the ancestors is great.
+putrasya ___ bhaktiḥ asti.,pitari,pitṛ,saptamī,ekavacanam,The son has devotion for his father.
+"he ___, atra upaviśa.",pitaḥ,pitṛ,sambodhana,ekavacanam,"O father, sit here."
+___ karma karoti.,kartā,"kartṛ, m.",prathamā,ekavacanam,The doer does the work.
+dvau ___ kāryam samāpayataḥ.,kartārau,"kartṛ, m.",prathamā,dvivacanam,Two doers finish the task.
+___ kāryāṇi kurvanti.,kartāraḥ,"kartṛ, m.",prathamā,bahuvacanam,The doers do the tasks.
+sarve ___ praśaṃsanti.,kartāram,"kartṛ, m.",dvitīyā,ekavacanam,Everyone praises the doer.
+___ kāryam kṛtam.,kartrā,"kartṛ, m.",tṛtīyā,ekavacanam,The task was done by the doer.
+rājā ___ puraskāram yacchati.,kartre,"kartṛ, m.",caturthī,ekavacanam,The king gives a prize to the doer.
+___ yaśaḥ vardhate.,kartuḥ,"kartṛ, m.",ṣaṣṭhī,ekavacanam,The doer's fame grows.
+"he ___, śīghram kuru.",kartaḥ,"kartṛ, m.",sambodhana,ekavacanam,"O doer, do it quickly."
+___ prajāḥ pālayati.,rājā,rājan,prathamā,ekavacanam,The king looks after his people.
+dvau ___ yuddham kurutaḥ.,rājānau,rājan,prathamā,dvivacanam,Two kings fight a battle.
+___ sabhāyām upaviśanti.,rājānaḥ,rājan,prathamā,bahuvacanam,The kings sit in the assembly.
+prajāḥ ___ namanti.,rājānam,rājan,dvitīyā,ekavacanam,The people bow to the king.
+vīraḥ śatrūṇām ___ jayati.,rājñaḥ,rājan,dvitīyā,bahuvacanam,The hero defeats the kings of the enemies.
+mantrī ___ saha vadati.,rājñā,rājan,tṛtīyā,ekavacanam,The minister speaks with the king.
+mantrī ___ patram yacchati.,rājñe,rājan,caturthī,ekavacanam,The minister gives the letter to the king.
+dūtaḥ ___ sandeśam ānayati.,rājñaḥ,rājan,pañcamī,ekavacanam,The messenger brings a message from the king.
+___ prāsādaḥ mahān asti.,rājñaḥ,rājan,ṣaṣṭhī,ekavacanam,The king's palace is large.
+___ kośāḥ pūrṇāḥ santi.,rājñām,rājan,ṣaṣṭhī,bahuvacanam,The kings' treasuries are full.
+prajānām viśvāsaḥ ___ asti.,rājñi / rājani,rājan,saptamī,ekavacanam,The people's trust is in the king.
+"he ___, mama vacanam śṛṇu.",rājan,rājan,sambodhana,ekavacanam,"O king, listen to my words."
+___ gṛham gacchati.,rāmā,rāmā,prathamā,ekavacanam,The woman goes home.
+dve ___ jalam ānayataḥ.,rāme,rāmā,prathamā,dvivacanam,Two women bring water.
+___ gāyanti.,rāmāḥ,rāmā,prathamā,bahuvacanam,The women sing.
+bālakaḥ ___ paśyati.,rāmām,rāmā,dvitīyā,ekavacanam,The boy sees the woman.
+bālikā ___ saha gacchati.,rāmayā,rāmā,tṛtīyā,ekavacanam,The girl goes with the woman.
+vaṇik ___ vastram yacchati.,rāmāyai,rāmā,caturthī,ekavacanam,The merchant gives cloth to the woman.
+bālakaḥ ___ phalam labhate.,rāmāyāḥ,rāmā,pañcamī,ekavacanam,The boy receives a fruit from the woman.
+___ gṛham sundaram asti.,rāmāyāḥ,rāmā,ṣaṣṭhī,ekavacanam,The woman's house is beautiful.
+"he ___, kutra gacchasi?",rāme,rāmā,sambodhana,ekavacanam,"O woman, where are you going?"
+___ vṛkṣam ārohati.,latā,latā,prathamā,ekavacanam,The creeper climbs the tree.
+dve ___ vṛkṣam veṣṭayataḥ.,late,latā,prathamā,dvivacanam,Two creepers wrap around the tree.
+udyāne ___ santi.,latāḥ,latā,prathamā,bahuvacanam,There are creepers in the garden.
+mālī ___ siñcati.,latām,latā,dvitīyā,ekavacanam,The gardener waters the creeper.
+vṛkṣaḥ ___ veṣṭitaḥ asti.,latayā,latā,tṛtīyā,ekavacanam,The tree is wrapped by a creeper.
+mālī ___ jalam yacchati.,latābhyaḥ,latā,caturthī,bahuvacanam,The gardener gives water to the creepers.
+___ puṣpāṇi patanti.,latāyāḥ,latā,pañcamī,ekavacanam,Flowers fall from the creeper.
+___ puṣpāṇi sundarāṇi santi.,latānām,latā,ṣaṣṭhī,bahuvacanam,The flowers of the creepers are beautiful.
+___ puṣpāṇi santi.,latāyām,latā,saptamī,ekavacanam,There are flowers on the creeper.
+bhramarāḥ ___ bhramanti.,latāsu,latā,saptamī,bahuvacanam,The bees roam among the creepers.
+___ sundarā asti.,mālā,mālā,prathamā,ekavacanam,The garland is beautiful.
+___ kaṇṭheṣu śobhante.,mālāḥ,mālā,prathamā,bahuvacanam,The garlands look beautiful on the necks.
+bālikā ___ racayati.,mālām,mālā,dvitīyā,ekavacanam,The girl makes a garland.
+bālikā dve ___ racayati.,māle,mālā,dvitīyā,dvivacanam,The girl makes two garlands.
+bhaktaḥ ___ devam alaṅkaroti.,mālayā,mālā,tṛtīyā,ekavacanam,The devotee adorns the god with a garland.
+dvābhyām ___ mandiram alaṅkṛtam.,mālābhyām,mālā,tṛtīyā,dvivacanam,The temple is decorated with two garlands.
+janāḥ ___ devam pūjayanti.,mālābhiḥ,mālā,tṛtīyā,bahuvacanam,The people worship the god with garlands.
+___ puṣpam patati.,mālāyāḥ,mālā,pañcamī,ekavacanam,A flower falls from the garland.
+___ śvetāni puṣpāṇi santi.,mālāyām,mālā,saptamī,ekavacanam,There are white flowers in the garland.
+___ vahati.,nadī,nadī,prathamā,ekavacanam,The river flows.
+dve ___ samudram gacchataḥ.,nadyau,nadī,prathamā,dvivacanam,Two rivers go to the ocean.
+___ samudram gacchanti.,nadyaḥ,nadī,prathamā,bahuvacanam,The rivers go to the ocean.
+janāḥ ___ paśyanti.,nadīm,nadī,dvitīyā,ekavacanam,The people look at the river.
+kṣetrāṇi ___ siktāni.,nadyā,nadī,tṛtīyā,ekavacanam,The fields are watered by the river.
+bhaktāḥ ___ puṣpāṇi arpayanti.,nadyai,nadī,caturthī,ekavacanam,The devotees offer flowers to the river.
+bālikā ___ jalam ānayati.,nadyāḥ,nadī,pañcamī,ekavacanam,The girl brings water from the river.
+___ tīre vṛkṣaḥ asti.,nadyāḥ,nadī,ṣaṣṭhī,ekavacanam,There is a tree on the bank of the river.
+___ jalam śuddham asti.,nadīnām,nadī,ṣaṣṭhī,bahuvacanam,The water of the rivers is pure.
+___ matsyāḥ santi.,nadyām,nadī,saptamī,ekavacanam,There are fish in the river.
+naukāḥ ___ calanti.,nadīṣu,nadī,saptamī,bahuvacanam,Boats move on the rivers.
+"he ___, asmān rakṣa.",nadi,nadī,sambodhana,ekavacanam,"O river, protect us."
+___ śivam pūjayati.,gaurī,gaurī,prathamā,ekavacanam,Gaurī worships Śiva.
+śivaḥ ___ paśyati.,gaurīm,gaurī,dvitīyā,ekavacanam,Śiva looks at Gaurī.
+śivaḥ ___ saha kailāse vasati.,gauryā,gaurī,tṛtīyā,ekavacanam,Śiva lives on Kailāsa with Gaurī.
+___ namaḥ.,gauryai,gaurī,caturthī,ekavacanam,Salutations to Gaurī.
+gaṇeśaḥ ___ modakam labhate.,gauryāḥ,gaurī,pañcamī,ekavacanam,Gaṇeśa gets a modaka from Gaurī.
+gaṇeśaḥ ___ putraḥ asti.,gauryāḥ,gaurī,ṣaṣṭhī,ekavacanam,Gaṇeśa is Gaurī's son.
+bhaktasya manaḥ ___ ramate.,gauryām,gaurī,saptamī,ekavacanam,The devotee's mind delights in Gaurī.
+"he ___, mām rakṣa.",gauri,gaurī,sambodhana,ekavacanam,"O Gaurī, protect me."
+tava ___ śuddhā bhavatu.,matiḥ,mati,prathamā,ekavacanam,May your thinking be pure.
+janānām ___ bhinnāḥ bhavanti.,matayaḥ,mati,prathamā,bahuvacanam,People's opinions differ.
+saḥ svām ___ dharme sthāpayati.,matim,mati,dvitīyā,ekavacanam,He fixes his mind on dharma.
+___ saḥ satyam jānāti.,matyā,mati,tṛtīyā,ekavacanam,He knows the truth through his intellect.
+vidyā ___ hitā bhavati.,matyai / mataye,mati,caturthī,ekavacanam,Learning is good for the mind.
+___ śaktiḥ mahatī asti.,matyāḥ / mateḥ,mati,ṣaṣṭhī,ekavacanam,The power of the intellect is great.
+tasya ___ doṣaḥ na asti.,matyām / matau,mati,saptamī,ekavacanam,There is no fault in his thinking.
+"he ___, śāntā bhava.",mate,mati,sambodhana,ekavacanam,"O mind, be calm."
+___ tṛṇam khādati.,dhenuḥ,dhenu,prathamā,ekavacanam,The cow eats grass.
+dve ___ jalam pibataḥ.,dhenū,dhenu,prathamā,dvivacanam,Two cows drink water.
+kṣetre ___ caranti.,dhenavaḥ,dhenu,prathamā,bahuvacanam,The cows graze in the field.
+gopālaḥ ___ vanam nayati.,dhenum,dhenu,dvitīyā,ekavacanam,The cowherd leads the cow to the forest.
+gopālaḥ ___ rakṣati.,dhenūḥ,dhenu,dvitīyā,bahuvacanam,The cowherd protects the cows.
+gopālaḥ ___ saha gacchati.,dhenvā,dhenu,tṛtīyā,ekavacanam,The cowherd walks with the cow.
+bālakaḥ ___ tṛṇam yacchati.,dhenvai / dhenave,dhenu,caturthī,ekavacanam,The boy gives grass to the cow.
+gopālaḥ ___ dugdham labhate.,dhenvāḥ / dhenoḥ,dhenu,pañcamī,ekavacanam,The cowherd gets milk from the cow.
+___ vatsaḥ krīḍati.,dhenvāḥ / dhenoḥ,dhenu,ṣaṣṭhī,ekavacanam,The cow's calf plays.
+___ dugdham madhuram asti.,dhenūnām,dhenu,ṣaṣṭhī,bahuvacanam,The cows' milk is sweet.
+vatsasya snehaḥ ___ asti.,dhenvām / dhenau,dhenu,saptamī,ekavacanam,The calf's affection is for the cow.
+___ bhojanam pacati.,mātā,mātṛ,prathamā,ekavacanam,Mother cooks the food.
+bālakaḥ ___ namati.,mātaram,mātṛ,dvitīyā,ekavacanam,The boy bows to his mother.
+bālakāḥ svāḥ ___ namanti.,mātṝḥ,mātṛ,dvitīyā,bahuvacanam,The boys bow to their mothers.
+bālikā ___ saha āpaṇam gacchati.,mātrā,mātṛ,tṛtīyā,ekavacanam,The girl goes to the market with her mother.
+putraḥ ___ puṣpāṇi yacchati.,mātre,mātṛ,caturthī,ekavacanam,The son gives flowers to his mother.
+bālakaḥ ___ modakam labhate.,mātuḥ,mātṛ,pañcamī,ekavacanam,The boy gets a sweet from his mother.
+___ snehaḥ mahān asti.,mātuḥ,mātṛ,ṣaṣṭhī,ekavacanam,A mother's love is great.
+putrasya bhaktiḥ ___ asti.,mātari,mātṛ,saptamī,ekavacanam,The son's devotion is for his mother.
+"he ___, aham kṣudhitaḥ asmi.",mātaḥ,mātṛ,sambodhana,ekavacanam,"O mother, I am hungry."
+___ madhuram asti.,phalam,phala,prathamā,ekavacanam,The fruit is sweet.
+vṛkṣe dve ___ staḥ.,phale,phala,prathamā,dvivacanam,There are two fruits on the tree.
+vṛkṣe ___ santi.,phalāni,phala,prathamā,bahuvacanam,There are fruits on the tree.
+bālakaḥ ___ khādati.,phalam,phala,dvitīyā,ekavacanam,The boy eats the fruit.
+vānarāḥ ___ khādanti.,phalāni,phala,dvitīyā,bahuvacanam,The monkeys eat the fruits.
+vānaraḥ ___ jīvati.,phalaiḥ,phala,tṛtīyā,bahuvacanam,The monkey lives on fruits.
+___ bījam patati.,phalāt,phala,pañcamī,ekavacanam,A seed falls from the fruit.
+___ rasaḥ madhuraḥ asti.,phalasya,phala,ṣaṣṭhī,ekavacanam,The juice of the fruit is sweet.
+___ kīṭaḥ asti.,phale,phala,saptamī,ekavacanam,There is an insect in the fruit.
+___ ghoram asti.,vanam,vana,prathamā,ekavacanam,The forest is dreadful.
+parvate ___ santi.,vanāni,vana,prathamā,bahuvacanam,There are forests on the mountain.
+siṃhaḥ ___ praviśati.,vanam,vana,dvitīyā,ekavacanam,The lion enters the forest.
+saḥ ___ āgacchati.,vanāt,vana,pañcamī,ekavacanam,He comes from the forest.
+___ madhye saraḥ asti.,vanasya,vana,ṣaṣṭhī,ekavacanam,There is a lake in the middle of the forest.
+siṃhaḥ ___ vasati.,vane,vana,saptamī,ekavacanam,The lion lives in the forest.
+___ bahavaḥ vṛkṣāḥ santi.,vaneṣu,vana,saptamī,bahuvacanam,There are many trees in the forests.
+___ śītalam asti.,jalam,jala,prathamā,ekavacanam,The water is cool.
+bālakaḥ ___ pibati.,jalam,jala,dvitīyā,ekavacanam,The boy drinks water.
+saḥ ___ hastau prakṣālayati.,jalena,jala,tṛtīyā,ekavacanam,He washes his hands with water.
+kṛṣakaḥ ___ kūpam khanati.,jalāya,jala,caturthī,ekavacanam,The farmer digs a well for water.
+matsyaḥ ___ bahiḥ āgacchati.,jalāt,jala,pañcamī,ekavacanam,The fish comes out of the water.
+___ varṇaḥ nīlaḥ asti.,jalasya,jala,ṣaṣṭhī,ekavacanam,The colour of the water is blue.
+matsyaḥ ___ vasati.,jale,jala,saptamī,ekavacanam,The fish lives in the water.
+___ śītalam asti.,vāri,vāri,prathamā,ekavacanam,The water is cool.
+saḥ ___ pādau prakṣālayati.,vāriṇā,vāri,tṛtīyā,ekavacanam,He washes his feet with water.
+kamalam ___ udgacchati.,vāriṇaḥ,vāri,pañcamī,ekavacanam,The lotus rises out of the water.
+___ svādaḥ madhuraḥ asti.,vāriṇaḥ,vāri,ṣaṣṭhī,ekavacanam,The taste of the water is sweet.
+___ matsyāḥ jīvanti.,vāriṇi,vāri,saptamī,ekavacanam,Fish live in water.
+mama dakṣiṇam ___ sphurati.,akṣi,akṣi,prathamā,ekavacanam,My right eye twitches.
+tasyāḥ ___ sundare staḥ.,akṣiṇī,akṣi,prathamā,dvivacanam,Her two eyes are beautiful.
+sarvāṇi ___ tam paśyanti.,akṣīṇi,akṣi,prathamā,bahuvacanam,All eyes look at him.
+aham ___ paśyāmi.,akṣibhyām,akṣi,tṛtīyā,dvivacanam,I see with my two eyes.
+tasya ___ aśru patati.,akṣṇaḥ,akṣi,pañcamī,ekavacanam,A tear falls from his eye.
+mama ___ dhūliḥ patitā.,akṣṇi / akṣaṇi,akṣi,saptamī,ekavacanam,Dust has fallen in my eye.
+___ madhuram asti.,madhu,madhu,prathamā,ekavacanam,Honey is sweet.
+bālakaḥ ___ khādati.,madhu,madhu,dvitīyā,ekavacanam,The boy eats honey.
+saḥ ___ saha dugdham pibati.,madhunā,madhu,tṛtīyā,ekavacanam,He drinks milk with honey.
+bhramaraḥ ___ puṣpam gacchati.,madhune,madhu,caturthī,ekavacanam,The bee goes to the flower for honey.
+___ svādaḥ madhuraḥ asti.,madhunaḥ,madhu,ṣaṣṭhī,ekavacanam,The taste of honey is sweet.
+___ makṣikā patitā.,madhuni,madhu,saptamī,ekavacanam,A fly has fallen into the honey.
+idam karma sukhasya ___ asti.,kartṛ,"kartṛ, n.",prathamā,ekavacanam,This deed is a bringer of happiness.
+sukhasya ___ karmāṇi kuru.,kartṝṇi,"kartṛ, n.",dvitīyā,bahuvacanam,Do deeds that bring happiness.
+sukhasya ___ karmaṇā saḥ prasīdati.,kartṛṇā / kartrā,"kartṛ, n.",tṛtīyā,ekavacanam,He is pleased by a deed that brings happiness.
+___ chātraḥ asmi.,aham,asmad,prathamā,ekavacanam,I am a student.
+___ chātrau svaḥ.,āvām,asmad,prathamā,dvivacanam,We two are students.
+___ chātrāḥ smaḥ.,vayam,asmad,prathamā,bahuvacanam,We are students.
+guruḥ ___ paśyati.,mām / mā,asmad,dvitīyā,ekavacanam,The teacher sees me.
+guruḥ ___ āhvayati.,asmān / naḥ,asmad,dvitīyā,bahuvacanam,The teacher calls us.
+___ saha āgaccha.,mayā,asmad,tṛtīyā,ekavacanam,Come with me.
+idam kāryam ___ kṛtam.,asmābhiḥ,asmad,tṛtīyā,bahuvacanam,This work was done by us.
+___ pustakam dehi.,mahyam / me,asmad,caturthī,ekavacanam,Give me the book.
+guruḥ ___ jñānam yacchati.,asmabhyam / naḥ,asmad,caturthī,bahuvacanam,The teacher gives us knowledge.
+saḥ ___ dūram gacchati.,mat,asmad,pañcamī,ekavacanam,He goes far away from me.
+___ nāma rāmaḥ.,mama / me,asmad,ṣaṣṭhī,ekavacanam,My name is Rāma.
+idam ___ gṛham asti.,āvayoḥ / nau,asmad,ṣaṣṭhī,dvivacanam,This is the house of us two.
+___ gṛham dūre asti.,asmākam / naḥ,asmad,ṣaṣṭhī,bahuvacanam,Our house is far away.
+___ viśvasihi.,mayi,asmad,saptamī,ekavacanam,Trust in me.
+guruḥ ___ snihyati.,asmāsu,asmad,saptamī,bahuvacanam,The teacher is fond of us.
+___ kutra gacchasi?,tvam,yuṣmad,prathamā,ekavacanam,Where are you going?
+___ kutra gacchathaḥ?,yuvām,yuṣmad,prathamā,dvivacanam,Where are you two going?
+___ kutra gacchatha?,yūyam,yuṣmad,prathamā,bahuvacanam,Where are you all going?
+aham ___ paśyāmi.,tvām / tvā,yuṣmad,dvitīyā,ekavacanam,I see you.
+guruḥ ___ āhvayati.,yuṣmān / vaḥ,yuṣmad,dvitīyā,bahuvacanam,The teacher calls you all.
+aham ___ saha gacchāmi.,tvayā,yuṣmad,tṛtīyā,ekavacanam,I go with you.
+idam citram ___ racitam.,yuṣmābhiḥ,yuṣmad,tṛtīyā,bahuvacanam,This picture was made by you all.
+aham ___ phalam yacchāmi.,tubhyam / te,yuṣmad,caturthī,ekavacanam,I give you a fruit.
+saḥ ___ bibheti.,tvat,yuṣmad,pañcamī,ekavacanam,He is afraid of you.
+___ nāma kim?,tava / te,yuṣmad,ṣaṣṭhī,ekavacanam,What is your name?
+___ gṛham kutra asti?,yuṣmākam / vaḥ,yuṣmad,ṣaṣṭhī,bahuvacanam,Where is your house (all of you)?
+aham ___ viśvasimi.,tvayi,yuṣmad,saptamī,ekavacanam,I trust in you.
+___ bālakaḥ paṭhati.,saḥ,"tad, m.",prathamā,ekavacanam,That boy studies.
+___ bālakau paṭhataḥ.,tau,"tad, m.",prathamā,dvivacanam,Those two boys study.
+___ bālakāḥ paṭhanti.,te,"tad, m.",prathamā,bahuvacanam,Those boys study.
+aham ___ bālakam jānāmi.,tam,"tad, m.",dvitīyā,ekavacanam,I know that boy.
+___ bālakān paśya.,tān,"tad, m.",dvitīyā,bahuvacanam,Look at those boys.
+___ bālakena saha aham krīḍāmi.,tena,"tad, m.",tṛtīyā,ekavacanam,I play with that boy.
+___ bālakaiḥ saha krīḍa.,taiḥ,"tad, m.",tṛtīyā,bahuvacanam,Play with those boys.
+aham ___ bālakāya pustakam yacchāmi.,tasmai,"tad, m.",caturthī,ekavacanam,I give a book to that boy.
+___ bālakebhyaḥ phalāni dehi.,tebhyaḥ,"tad, m.",caturthī,bahuvacanam,Give fruits to those boys.
+___ vṛkṣāt patram patati.,tasmāt,"tad, m.",pañcamī,ekavacanam,A leaf falls from that tree.
+___ bālakasya nāma kim?,tasya,"tad, m.",ṣaṣṭhī,ekavacanam,What is that boy's name?
+___ bālakānām gṛham dūre asti.,teṣām,"tad, m.",ṣaṣṭhī,bahuvacanam,Those boys' house is far away.
+___ grāme aham vasāmi.,tasmin,"tad, m.",saptamī,ekavacanam,I live in that village.
+___ grāmeṣu jalam na asti.,teṣu,"tad, m.",saptamī,bahuvacanam,There is no water in those villages.
+___ bālikā gāyati.,sā,"tad, f.",prathamā,ekavacanam,That girl sings.
+___ bālike gāyataḥ.,te,"tad, f.",prathamā,dvivacanam,Those two girls sing.
+___ bālikāḥ nṛtyanti.,tāḥ,"tad, f.",prathamā,bahuvacanam,Those girls dance.
+aham ___ bālikām jānāmi.,tām,"tad, f.",dvitīyā,ekavacanam,I know that girl.
+___ bālikayā saha aham gacchāmi.,tayā,"tad, f.",tṛtīyā,ekavacanam,I go with that girl.
+___ bālikābhiḥ saha sā krīḍati.,tābhiḥ,"tad, f.",tṛtīyā,bahuvacanam,She plays with those girls.
+___ bālikāyai pustakam dehi.,tasyai,"tad, f.",caturthī,ekavacanam,Give the book to that girl.
+___ bālikāyāḥ nāma kim?,tasyāḥ,"tad, f.",ṣaṣṭhī,ekavacanam,What is that girl's name?
+___ bālikānām mātā āgacchati.,tāsām,"tad, f.",ṣaṣṭhī,bahuvacanam,The mother of those girls is coming.
+___ nagaryām bahūni mandirāṇi santi.,tasyām,"tad, f.",saptamī,ekavacanam,There are many temples in that city.
+___ nadīṣu jalam asti.,tāsu,"tad, f.",saptamī,bahuvacanam,There is water in those rivers.
+___ phalam madhuram asti.,tat,"tad, n.",prathamā,ekavacanam,That fruit is sweet.
+___ phale madhure staḥ.,te,"tad, n.",prathamā,dvivacanam,Those two fruits are sweet.
+___ phalāni pakvāni santi.,tāni,"tad, n.",prathamā,bahuvacanam,Those fruits are ripe.
+aham ___ pustakam paṭhāmi.,tat,"tad, n.",dvitīyā,ekavacanam,I read that book.
+___ vane siṃhaḥ vasati.,tasmin,"tad, n.",saptamī,ekavacanam,A lion lives in that forest.
+___ paṭhati saḥ jānāti.,yaḥ,"yad, m.",prathamā,ekavacanam,"He who studies, knows."
+___ āgacchataḥ tau mama bhrātarau staḥ.,yau,"yad, m.",prathamā,dvivacanam,The two who are coming are my brothers.
+___ paṭhanti te jānanti.,ye,"yad, m.",prathamā,bahuvacanam,"Those who study, know."
+___ bālakam tvam paśyasi saḥ mama bhrātā.,yam,"yad, m.",dvitīyā,ekavacanam,The boy whom you see is my brother.
+___ saha tvam gacchasi saḥ kaḥ?,yena,"yad, m.",tṛtīyā,ekavacanam,Who is the man with whom you are going?
+___ tvam pustakam yacchasi saḥ mama mitram.,yasmai,"yad, m.",caturthī,ekavacanam,The one to whom you give the book is my friend.
+___ vṛkṣāt phalam patati saḥ āmraḥ.,yasmāt,"yad, m.",pañcamī,ekavacanam,The tree from which the fruit falls is a mango tree.
+___ gṛham etat saḥ dhanikaḥ.,yasya,"yad, m.",ṣaṣṭhī,ekavacanam,"The man whose house this is, is rich."
+___ gṛhāṇi dūre santi te bālakāḥ yānena āgacchanti.,yeṣām,"yad, m.",ṣaṣṭhī,bahuvacanam,The boys whose houses are far away come by vehicle.
+___ grāme tvam vasasi saḥ sundaraḥ.,yasmin,"yad, m.",saptamī,ekavacanam,The village in which you live is beautiful.
+___ gāyati sā mama bhaginī.,yā,"yad, f.",prathamā,ekavacanam,She who sings is my sister.
+___ gāyanti tāḥ mama bhaginyaḥ.,yāḥ,"yad, f.",prathamā,bahuvacanam,Those women who sing are my sisters.
+___ tvam paśyasi sā mama mātā.,yām,"yad, f.",dvitīyā,ekavacanam,The woman whom you see is my mother.
+___ saha tvam vadasi sā kā?,yayā,"yad, f.",tṛtīyā,ekavacanam,Who is the woman you are speaking with?
+___ tvam puṣpam yacchasi sā kā?,yasyai,"yad, f.",caturthī,ekavacanam,Who is the woman to whom you give the flower?
+___ putraḥ vīraḥ sā mātā sukhinī.,yasyāḥ,"yad, f.",ṣaṣṭhī,ekavacanam,The mother whose son is brave is happy.
+___ nagaryām tvam vasasi sā sundarā.,yasyām,"yad, f.",saptamī,ekavacanam,The city in which you live is beautiful.
+___ tvam icchasi tat aham karomi.,yat,"yad, n.",prathamā,ekavacanam,"Whatever you want, I do."
+___ phalāni tvam ānayasi tāni madhurāṇi.,yāni,"yad, n.",dvitīyā,bahuvacanam,The fruits that you bring are sweet.
+___ āgacchati?,kaḥ,"kim, m.",prathamā,ekavacanam,Who is coming?
+___ āgacchataḥ?,kau,"kim, m.",prathamā,dvivacanam,Which two men are coming?
+___ āgacchanti?,ke,"kim, m.",prathamā,bahuvacanam,Which men are coming?
+tvam ___ paśyasi?,kam,"kim, m.",dvitīyā,ekavacanam,Whom do you see?
+tvam ___ saha gacchasi?,kena,"kim, m.",tṛtīyā,ekavacanam,With whom are you going?
+tvam ___ pustakam yacchasi?,kasmai,"kim, m.",caturthī,ekavacanam,To whom do you give the book?
+tvam ___ bibheṣi?,kasmāt,"kim, m.",pañcamī,ekavacanam,Whom are you afraid of?
+idam ___ gṛham?,kasya,"kim, m.",ṣaṣṭhī,ekavacanam,Whose house is this?
+imāni ___ bālakānām pustakāni?,keṣām,"kim, m.",ṣaṣṭhī,bahuvacanam,Which boys do these books belong to?
+___ grāme tvam vasasi?,kasmin,"kim, m.",saptamī,ekavacanam,In which village do you live?
+___ bālikā gāyati?,kā,"kim, f.",prathamā,ekavacanam,Which girl is singing?
+___ bālikāḥ nṛtyanti?,kāḥ,"kim, f.",prathamā,bahuvacanam,Which girls are dancing?
+tvam ___ bālikām paśyasi?,kām,"kim, f.",dvitīyā,ekavacanam,Which girl do you see?
+tvam ___ bālikayā saha gacchasi?,kayā,"kim, f.",tṛtīyā,ekavacanam,Which girl are you going with?
+___ bālikāyai tvam puṣpam yacchasi?,kasyai,"kim, f.",caturthī,ekavacanam,To which girl do you give the flower?
+eṣā ___ bālikāyāḥ mālā?,kasyāḥ,"kim, f.",ṣaṣṭhī,ekavacanam,Which girl's garland is this?
+tvam ___ nagaryām vasasi?,kasyām,"kim, f.",saptamī,ekavacanam,In which city do you live?
+idam ___?,kim,"kim, n.",prathamā,ekavacanam,What is this?
+tvam ___ icchasi?,kim,"kim, n.",dvitīyā,ekavacanam,What do you want?
+___ phalāni tvam icchasi?,kāni,"kim, n.",dvitīyā,bahuvacanam,Which fruits do you want?
+___ mama bhrātā asti.,ayam,"idam, m.",prathamā,ekavacanam,This is my brother.
+___ bālakau paṭhataḥ.,imau,"idam, m.",prathamā,dvivacanam,These two boys study.
+___ mama bhrātaraḥ santi.,ime,"idam, m.",prathamā,bahuvacanam,These are my brothers.
+aham ___ bālakam jānāmi.,imam,"idam, m.",dvitīyā,ekavacanam,I know this boy.
+___ bālakān paśya.,imān,"idam, m.",dvitīyā,bahuvacanam,Look at these boys.
+___ bālakena saha aham krīḍāmi.,anena,"idam, m.",tṛtīyā,ekavacanam,I play with this boy.
+___ bālakaiḥ saha sā krīḍati.,ebhiḥ,"idam, m.",tṛtīyā,bahuvacanam,She plays with these boys.
+___ bālakāya phalam dehi.,asmai,"idam, m.",caturthī,ekavacanam,Give the fruit to this boy.
+___ vṛkṣāt phalam patati.,asmāt,"idam, m.",pañcamī,ekavacanam,A fruit falls from this tree.
+___ bālakasya nāma kim?,asya,"idam, m.",ṣaṣṭhī,ekavacanam,What is this boy's name?
+___ bālakānām guruḥ kaḥ?,eṣām,"idam, m.",ṣaṣṭhī,bahuvacanam,Who is these boys' teacher?
+___ grāme aham vasāmi.,asmin,"idam, m.",saptamī,ekavacanam,I live in this village.
+___ grāmeṣu jalam asti.,eṣu,"idam, m.",saptamī,bahuvacanam,There is water in these villages.
+___ mama bhaginī asti.,iyam,"idam, f.",prathamā,ekavacanam,This is my sister.
+___ bālikāḥ gāyanti.,imāḥ,"idam, f.",prathamā,bahuvacanam,These girls sing.
+aham ___ bālikām jānāmi.,imām,"idam, f.",dvitīyā,ekavacanam,I know this girl.
+___ bālikayā saha mama bhaginī krīḍati.,anayā,"idam, f.",tṛtīyā,ekavacanam,My sister plays with this girl.
+___ bālikāyai pustakam dehi.,asyai,"idam, f.",caturthī,ekavacanam,Give the book to this girl.
+___ bālikāyāḥ nāma sītā.,asyāḥ,"idam, f.",ṣaṣṭhī,ekavacanam,This girl's name is Sītā.
+___ bālikānām mātā āgacchati.,āsām,"idam, f.",ṣaṣṭhī,bahuvacanam,The mother of these girls is coming.
+___ nagaryām bahavaḥ janāḥ vasanti.,asyām,"idam, f.",saptamī,ekavacanam,Many people live in this city.
+___ pustakam mama asti.,idam,"idam, n.",prathamā,ekavacanam,This book is mine.
+___ phale pakve staḥ.,ime,"idam, n.",prathamā,dvivacanam,These two fruits are ripe.
+___ phalāni madhurāṇi santi.,imāni,"idam, n.",prathamā,bahuvacanam,These fruits are sweet.
+aham ___ phalam khādāmi.,idam,"idam, n.",dvitīyā,ekavacanam,I eat this fruit.

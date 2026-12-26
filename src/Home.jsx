@@ -7,7 +7,7 @@ import background from '../images/india-cary-1806.jpg'
 const levels = [
   { name: 'Republic', path: '/republic', description: 'Varṇamālā · The Alphabet' },
   ...quizLevels.map(({ id, name, description }) => ({ name, path: `/${id}`, description })),
-  { name: 'Rashtrakuta' },
+  { name: 'Rashtrakuta', path: '/rashtrakuta', description: 'Śabdarūpāṇi · Declensions' },
   { name: 'Chalukya' },
   { name: 'Kamarupa' },
   { name: 'Gupta' },

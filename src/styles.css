@@ -236,11 +236,44 @@ body {
   font-family: 'EB Garamond', Georgia, serif;
 }
 
+/* Rashtrakuta (level 5): the rock-cut Kailasa temple at Ellora from above. Dark stone glass and vermilion. */
+.rashtrakuta {
+  --focus: 45% 62%; /* keep the temple, not the sky, in view on narrow screens */
+  --overlay: linear-gradient(rgba(12, 10, 10, 0.45), rgba(12, 10, 10, 0.3));
+
+  --panel-bg: rgba(28, 24, 24, 0.8);
+  --panel-bg-solid: rgba(31, 27, 27, 0.97);
+  --panel-border: rgba(232, 128, 104, 0.34);
+  --panel-border-soft: rgba(236, 170, 150, 0.2);
+  --panel-outline: none;
+  --panel-blur: blur(10px);
+  --tint: rgba(236, 170, 150, 0.1);
+  --text: #f5eee9;
+  --text-soft: rgba(245, 238, 233, 0.7);
+  --tile-bg: rgba(236, 170, 150, 0.08);
+  --tile-bg-empty: rgba(236, 170, 150, 0.04);
+  --accent: #e8806a;
+  --accent-strong: #f39d89;
+  --on-accent: #1c0d09;
+  --bad: #f08a7a;
+  --bad-bg: rgba(240, 138, 122, 0.16);
+  --good: #9fd39a;
+  --good-bg: rgba(159, 211, 154, 0.14);
+  --warn: #f2cf7a;
+  --warn-bg: rgba(242, 207, 122, 0.14);
+  --focus-ring: #f39d89;
+  --backdrop: rgba(0, 0, 0, 0.6);
+
+  color-scheme: dark;
+  font-family: 'EB Garamond', Georgia, serif;
+}
+
 /* The vignette is for old prints; the photos don't need it. */
 .republic::after,
 .maratha::after,
 .vijayanagara::after,
-.chola::after {
+.chola::after,
+.rashtrakuta::after {
   content: none;
 }
 
@@ -417,6 +450,8 @@ a.level-card .level-number {
 
 .level-panel-buttons {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 12px;
 }
 
@@ -1133,6 +1168,441 @@ a.level-card .level-number {
     flex: 0 0 calc((100% - 24px) / 5);
     min-width: 0;
     padding: 8px 2px;
+    font-size: 1.35rem;
+  }
+}
+
+/* ---------- Declensions lesson (Rashtrakuta) ---------- */
+
+.declension-lesson h3 {
+  margin: 28px 0 10px;
+  font-weight: 500;
+  font-size: 1.45rem;
+}
+
+.declension-intro {
+  max-width: 62ch;
+  margin: 18px 0 0;
+  font-size: 1.25rem;
+  line-height: 1.55;
+}
+
+.case-list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.case-list div {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--panel-border-soft);
+}
+
+.case-list dt {
+  flex: none;
+  min-width: 7.5em;
+  font-weight: 600;
+}
+
+.case-list dd {
+  margin: 0;
+}
+
+.case-question {
+  font-style: italic;
+  color: var(--text-soft);
+}
+
+.gender-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.gender-tab,
+.word-chip {
+  border: 1px solid var(--panel-border-soft);
+  background: var(--tile-bg);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.gender-tab {
+  padding: 8px 6px;
+  text-align: center;
+}
+
+.gender-tab:hover,
+.word-chip:hover {
+  border-color: var(--accent);
+}
+
+.gender-tab[aria-pressed='true'],
+.word-chip[aria-pressed='true'] {
+  border-color: var(--accent-strong);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.gender-tab[aria-pressed='true'] .row-english {
+  color: inherit;
+}
+
+.gender-tab:focus-visible,
+.word-chip:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.word-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin-bottom: 18px;
+}
+
+.word-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.word-group-label {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--text-soft);
+}
+
+.word-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.word-chip {
+  padding: 5px 14px;
+  font-size: 1.15rem;
+}
+
+.pronoun-chips {
+  margin-bottom: 10px;
+}
+
+/* The gender switch for tad, yad, kim and idam: smaller than the pronoun buttons, joined as one control. */
+.linga-switch {
+  display: inline-flex;
+  margin-bottom: 18px;
+  border: 1px solid var(--panel-border-soft);
+}
+
+.linga-switch button {
+  padding: 4px 12px;
+  border: none;
+  background: transparent;
+  color: var(--text-soft);
+  font: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.linga-switch button + button {
+  border-left: 1px solid var(--panel-border-soft);
+}
+
+.linga-switch button:hover {
+  color: var(--text);
+}
+
+.linga-switch button[aria-pressed='true'] {
+  background: var(--tint);
+  color: var(--accent);
+}
+
+.linga-switch button:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.declension-scroll {
+  overflow-x: auto;
+}
+
+.declension-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 6px;
+}
+
+.declension-table caption {
+  margin-bottom: 4px;
+  font-size: 1.35rem;
+  text-align: left;
+  color: var(--accent);
+}
+
+.declension-table th {
+  font-weight: 400;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.declension-table thead th {
+  padding: 0 8px;
+  text-align: center;
+}
+
+.declension-table tbody th {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  min-width: 150px;
+  padding: 6px 12px 6px 0;
+  background: var(--panel-bg-solid);
+}
+
+.declension-table td {
+  min-width: 120px;
+  padding: 8px 10px;
+  border: 1px solid var(--panel-border-soft);
+  background: var(--tile-bg);
+  font-size: 1.25rem;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.declension-table thead td {
+  border: none;
+  background: none;
+}
+
+.declension-note {
+  margin: 6px 0 0;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--text-soft);
+}
+
+@media (max-width: 560px) {
+  .gender-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Each case's label sits above its three forms; each form is labelled with its number. */
+  .declension-table,
+  .declension-table tbody {
+    display: block;
+  }
+
+  .declension-table thead {
+    display: none;
+  }
+
+  .declension-table caption {
+    display: block;
+  }
+
+  .declension-table tr {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+
+  .declension-table tbody th {
+    position: static;
+    grid-column: 1 / -1;
+    min-width: 0;
+    padding: 0;
+  }
+
+  .declension-table th .row-sanskrit,
+  .declension-table th .row-english {
+    display: inline;
+  }
+
+  .declension-table th .row-english::before {
+    content: ' · ';
+  }
+
+  .declension-table td {
+    min-width: 0;
+    padding: 6px 4px;
+    font-size: 1.05rem;
+    overflow-wrap: anywhere;
+  }
+
+  .declension-table td::before {
+    content: attr(data-number);
+    display: block;
+    font-size: 0.75rem;
+    font-style: italic;
+    color: var(--text-soft);
+  }
+}
+
+/* ---------- Rashtrakuta: rebuilding the tables and Sentences ---------- */
+
+.rashtrakuta-tally {
+  font-style: italic;
+}
+
+.group-picker-body {
+  padding: 4px 20px 20px;
+}
+
+.group-picker-note {
+  margin: 12px 0 4px;
+  font-size: 1.05rem;
+  color: var(--text-soft);
+}
+
+.group-picker-row {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--panel-border-soft);
+}
+
+.group-picker-row:last-child {
+  border-bottom: none;
+}
+
+.group-picker-gender {
+  margin: 0 0 8px;
+}
+
+.group-picker-gender .row-sanskrit,
+.group-picker-gender .row-english {
+  display: inline;
+}
+
+.group-picker-gender .row-english::before {
+  content: ' · ';
+}
+
+.word-chip.is-done {
+  border-color: var(--good);
+  color: var(--good);
+}
+
+.declension-game-group {
+  font-size: 1.15rem;
+  color: var(--text-soft);
+}
+
+.declension-game .declension-table {
+  margin-top: 14px;
+}
+
+/* The filled-in example table in Practice: muted, so the empty tables are what stand out. */
+.declension-example {
+  opacity: 0.8;
+}
+
+.declension-example-label {
+  margin: 14px 0 -8px;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--text-soft);
+}
+
+.declension-table td.chart-cell {
+  min-width: 120px;
+  border-style: dashed;
+  background: var(--tile-bg-empty);
+}
+
+.declension-table td.chart-cell .chart-cell-button {
+  min-height: 44px;
+  font-size: 1.2rem;
+}
+
+.declension-table td.chart-cell.is-filled {
+  border-style: solid;
+  background: var(--tile-bg);
+}
+
+.declension-table td.chart-cell.is-rejected {
+  border: 1px solid var(--bad);
+  background: var(--bad-bg);
+  animation: shake 0.3s ease;
+}
+
+.declension-table td.chart-cell.is-wrong {
+  border: 2px solid var(--bad);
+  background: var(--bad-bg);
+}
+
+.declension-table td.chart-cell.is-right {
+  border-color: var(--good);
+}
+
+.letter-tile.form-tile {
+  font-size: 1.15rem;
+}
+
+.sentence-prompt {
+  margin: 8px 0 6px;
+  font-size: 1.6rem;
+  line-height: 1.5;
+}
+
+.sentence-blank {
+  display: inline-block;
+  min-width: 5em;
+  margin: 0 0.15em;
+  border-bottom: 2px solid var(--accent);
+  text-align: center;
+}
+
+.sentence-blank.is-right {
+  border-color: var(--good);
+  color: var(--good);
+}
+
+.sentence-blank.is-almost,
+.sentence-blank.is-wrong {
+  border-color: var(--bad);
+}
+
+.sentence-english {
+  margin: 0;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--text-soft);
+}
+
+.sentence-word {
+  margin: 6px 0 14px;
+  font-size: 1.05rem;
+  color: var(--text-soft);
+}
+
+.sentence-word span {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+@media (max-width: 560px) {
+  .declension-table td.chart-cell {
+    min-width: 0;
+  }
+
+  .declension-table td.chart-cell .chart-cell-button {
+    min-height: 40px;
+    padding: 4px 2px;
+    font-size: 1rem;
+  }
+
+  .group-picker-body {
+    padding: 4px 12px 16px;
+  }
+
+  .sentence-prompt {
     font-size: 1.35rem;
   }
 }
