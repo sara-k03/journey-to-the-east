@@ -5,7 +5,7 @@ import background from '../images/india-cary-1806.jpg'
 
 // Levels with a `path` are open; the rest say "Coming soon".
 const levels = [
-  { name: 'Republic', path: '/republic', description: 'Varṇamālā · The Alphabet' },
+  { name: 'Republic', path: '/republic', description: 'Varṇamālā · Alphabet' },
   ...quizLevels.map(({ id, name, description }) => ({ name, path: `/${id}`, description })),
   { name: 'Rashtrakuta', path: '/rashtrakuta', description: 'Śabdarūpāṇi · Declensions' },
   { name: 'Chalukya' },

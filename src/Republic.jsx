@@ -24,7 +24,7 @@ export default function Republic() {
 
       <header className="title-banner">
         <h1 className="title">Republic</h1>
-        <p className="subtitle">Level 1 · Varṇamālā · The Alphabet</p>
+        <p className="subtitle">Level 1 · Varṇamālā · Alphabet</p>
       </header>
 
       {view === 'menu' ? (
@@ -51,7 +51,7 @@ export default function Republic() {
         />
       )}
 
-      <Dialog open={lessonOpen && view !== 'game'} onClose={() => setLessonOpen(false)} title="Varṇamālā · The Alphabet">
+      <Dialog open={lessonOpen && view !== 'game'} onClose={() => setLessonOpen(false)} title="Varṇamālā · Alphabet">
         <AlphabetLesson />
       </Dialog>
     </div>
